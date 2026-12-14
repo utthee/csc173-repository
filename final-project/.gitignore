@@ -1,7 +1,12 @@
-landcover.ai.v1/
 data/
+landcover.ai.v1/
+outputs/
 checkpoints/
 *.pth
-outputs/*.png
-.ipynb_checkpoints/
+samples_ph/
+samples_demo/
 configs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.gradio/
