@@ -14,11 +14,16 @@ from predict import (CHECKPOINT, IMG_EXTS, default_threshold, load_model,
 
 # ----------------------------- CONFIG ---------------------------------
 EXAMPLE_DIRS = [Path("samples_ph"), Path("samples_demo")]   # optional folders
+FINETUNED_CKPT = Path("outputs/finetune/finetuned_ph.pth")
 MAX_SIDE = 4000          # larger uploads are downscaled to keep the demo fast
 # ----------------------------------------------------------------------
 
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-MODEL = load_model(DEVICE, CHECKPOINT)
+USE_BASE = "--base" in sys.argv          # python demo.py --base  -> LandCover.ai-only model
+CKPT = CHECKPOINT if USE_BASE or not FINETUNED_CKPT.exists() else FINETUNED_CKPT
+MODEL_NAME = ("base model (LandCover.ai)" if CKPT == CHECKPOINT
+              else "fine-tuned on Philippine imagery")
+MODEL = load_model(DEVICE, CKPT)
 DEFAULT_T = default_threshold()
 
 
@@ -82,8 +87,8 @@ def find_examples():
 def build_ui():
     with gr.Blocks(title="Manmade vs Natural Detector") as ui:
         gr.Markdown(
-            "Manmade vs Natural Structure Detection\n"
-            "U-Net (ResNet-34) trained on LandCover.ai · "
+            "# Manmade vs Natural Structure Detection\n"
+            f"U-Net (ResNet-34), {MODEL_NAME} · "
             "<span style='color:#e61e1e'>■ Red = Manmade</span> (buildings, roads) · "
             "<span style='color:#1eb43c'>■ Green = Natural</span> (woodland, water, fields)")
         cache = gr.State(None)
@@ -114,6 +119,6 @@ def build_ui():
 
 
 if __name__ == "__main__":
-    print(f"Loading model on {DEVICE} ... warming up")
+    print(f"Loaded {CKPT} ({MODEL_NAME}) on {DEVICE} ... warming up")
     warm_up()
     build_ui().launch(inbrowser=True)
