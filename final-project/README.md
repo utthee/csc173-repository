@@ -2,6 +2,10 @@
 
 A U-Net (ResNet-34 encoder) that labels every pixel of an aerial image as **Manmade** (buildings, roads) or **Natural** (woodland, water, fields). Trained on the [LandCover.ai](https://landcover.ai.linuxpolska.com/) dataset.
 
+**Video presentation:** [Video presentation](https://youtu.be/rC_e_7V6Fp4)
+
+**Slides:** [presentation/slides.pdf](presentation/slides.pdf)
+
 ## Final Results
 
 Two models: the **base model** trained on LandCover.ai (Poland), and the **fine-tuned model** adapted to the Philippines with 26 hand-labeled tiles.
