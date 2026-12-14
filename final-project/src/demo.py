@@ -1,6 +1,7 @@
 
 """demo.py - Interactive web demo for the Manmade vs Natural segmentation model."""
 
+import sys
 import time
 from pathlib import Path
 
