@@ -62,5 +62,5 @@
 - [x] Finish labeling Philippine images
 - [x] Fine-tune the model and compare before vs. after
 - [x] Complete README.md with final results
-- [ ] Record 5-min demo video
-- [ ] Final presentation slides
+- [X] Record 5-min demo video
+- [X] Final presentation slides
