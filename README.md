@@ -7,7 +7,7 @@ This repository contains my coursework for CSC173 Intelligent Systems.
 ## Final Project
 **[Manmade vs. Natural Structure Detection in Aerial Imagery](final-project/)**: U-Net segmentation trained on LandCover.ai and fine-tuned on Philippine imagery.
 
-**Video presentation:** [Video presentation](https://youtu.be/rC_e_7V6Fp4)
+**Video presentation:** [Video presentation](https://youtu.be/hWovuq6Eiv0)
 
 **Slides:** [Manmade vs Natural Structure Detection.pdf](final-project/presentation/Manmade%20vs%20Natural%20Structure%20Detection.pdf)
 
