@@ -4,6 +4,8 @@ A U-Net (ResNet-34 encoder) that labels every pixel of an aerial image as **Manm
 
 **Video presentation:** [Video presentation](https://youtu.be/hWovuq6Eiv0)
 
+**Github Pages:** [Github Pages](https://utthee.github.io/csc173-repository/final-project/) 
+
 **Slides:** [presentation/slides.pdf](presentation/slides.pdf)
 
 ## Final Results

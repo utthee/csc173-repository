@@ -9,6 +9,8 @@ This repository contains my coursework for CSC173 Intelligent Systems.
 
 **Video presentation:** [Video presentation](https://youtu.be/hWovuq6Eiv0)
 
+**Github Pages:** [Github Pages](https://utthee.github.io/csc173-repository/final-project/) 
+
 **Slides:** [Manmade vs Natural Structure Detection.pdf](final-project/presentation/Manmade%20vs%20Natural%20Structure%20Detection.pdf)
 
 - [Proposal](final-project/proposal.md)
